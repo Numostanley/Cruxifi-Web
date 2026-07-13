@@ -24,20 +24,29 @@ export function Footer() {
 
           <div className="flex flex-col gap-3 sm:items-end">
             <a
-              href="mailto:hello@cruxifi.com"
-              className="font-outfit text-sm text-text-2 transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              href="mailto:hello@cruxifi.com?subject=Infrastructure%20review%20request"
+              className="inline-flex items-center gap-1.5 rounded-full border border-accent bg-accent px-4 py-2 font-outfit text-sm font-medium text-[#02071a] transition-colors hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
             >
-              hello@cruxifi.com
-            </a>
-            <a
-              href="https://firmhook.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1.5 font-outfit text-sm text-accent transition-colors hover:border-accent/50 hover:bg-accent/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-            >
-              FirmHook
+              Request an infrastructure review
               <ArrowUpRight size={13} />
             </a>
+            <div className="flex items-center gap-4">
+              <a
+                href="mailto:hello@cruxifi.com"
+                className="font-outfit text-sm text-text-2 transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              >
+                hello@cruxifi.com
+              </a>
+              <a
+                href="https://firmhook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1.5 font-outfit text-sm text-accent transition-colors hover:border-accent/50 hover:bg-accent/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              >
+                FirmHook
+                <ArrowUpRight size={13} />
+              </a>
+            </div>
           </div>
         </div>
 

@@ -19,11 +19,11 @@ const jetBrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Cruxifi - Infrastructure for Critical Systems",
   description:
-    "Cruxifi builds developer-first infrastructure tools for the most critical parts of modern backend systems: reliable delivery, observability, and intelligent debugging.",
+    "Cruxifi Labs is an infrastructure engineering company. We build developer-first products like FirmHook and partner with engineering teams on infrastructure audits, architecture, and implementation for reliability, scalability, and resilience.",
   openGraph: {
     title: "Cruxifi - Infrastructure for Critical Systems",
     description:
-      "Developer-first infrastructure for reliable delivery, observability, and intelligent debugging.",
+      "An infrastructure engineering company. We build infrastructure products and partner with teams on audits, architecture, and implementation.",
     url: "https://cruxifi.com",
     siteName: "Cruxifi",
     type: "website",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Cruxifi - Infrastructure for Critical Systems",
     description:
-      "Developer-first infrastructure for reliable delivery, observability, and intelligent debugging.",
+      "An infrastructure engineering company. We build infrastructure products and partner with teams on audits, architecture, and implementation.",
   },
 };
 

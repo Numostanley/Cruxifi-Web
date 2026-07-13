@@ -5,8 +5,9 @@ import { Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 
 const navLinks = [
+  { label: "About", href: "#about" },
+  { label: "Services", href: "#services" },
   { label: "Products", href: "#products" },
-  { label: "Values", href: "#values" },
   { label: "Contact", href: "#contact" },
 ];
 
