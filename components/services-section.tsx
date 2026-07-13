@@ -189,7 +189,7 @@ export function ServicesSection() {
         >
           <div>
             <p className="font-outfit text-base font-medium text-text-1">
-              Lead with value, not a pitch.
+              We lead with value, not a pitch.
             </p>
             <p className="mt-1.5 max-w-md font-outfit text-sm leading-7 text-text-2">
               We&apos;ll review your platform and share what we find — even if we
