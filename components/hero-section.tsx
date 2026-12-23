@@ -62,9 +62,9 @@ export function HeroSection() {
           className="mx-auto mb-10 max-w-160 font-outfit text-[clamp(0.8125rem,12vw,1rem)] text-text-1 leading-[180%]"
         >
           The hardest problems in software are also the most important ones.
-          Cruxifi builds infrastructure products and partners with engineering
-          teams to review, design, and harden the systems they can&apos;t afford
-          to lose.
+          Cruxifi builds its own products and partners with engineering teams
+          to review, design, and harden the systems they can&apos;t afford to
+          lose.
         </motion.p>
 
         <motion.div
@@ -76,7 +76,7 @@ export function HeroSection() {
           className="flex flex-col items-center justify-center gap-3 sm:flex-row"
         >
           <a
-            href="mailto:hello@cruxifi.com?subject=Infrastructure%20review%20request"
+            href="mailto:admin@cruxifi.com?subject=Infrastructure%20review%20request"
             className="inline-flex items-center gap-2 rounded-full border border-accent bg-accent px-5 py-2.5 font-outfit text-sm font-medium text-[#02071a] transition-colors hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
           >
             Request an infrastructure review
