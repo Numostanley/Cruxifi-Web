@@ -13,7 +13,7 @@ import { DecorativeRing, RingIntersectionBlur } from "./decorative-ring";
 import { EASE } from "./reveal";
 
 const REVIEW_MAILTO =
-  "mailto:hello@cruxifi.com?subject=Infrastructure%20review%20request";
+  "mailto:admin@cruxifi.com?subject=Infrastructure%20review%20request";
 
 const services = [
   {

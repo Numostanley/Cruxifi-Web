@@ -79,8 +79,8 @@ export function AboutSection() {
             </p>
             <p>
               We work in two ways. We{" "}
-              <span className="text-text-1">build infrastructure products</span>{" "}
-              for developers, starting with FirmHook. And we{" "}
+              <span className="text-text-1">build our own products</span>:
+              FirmHook for developers, and Okubo for everyday money. And we{" "}
               <span className="text-text-1">partner with engineering teams</span>{" "}
               — reviewing, architecting, and implementing the systems they can&apos;t
               afford to lose. Both are built on the same foundation.
